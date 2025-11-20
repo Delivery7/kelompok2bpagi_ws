@@ -1,0 +1,11 @@
+# Ignore build and install dirs
+build/
+install/
+log/
+
+# ROS 2 specific
+.colcon/
+*.log
+
+# VSCode settings (optional)
+.vscode/
